@@ -20,6 +20,7 @@
 TP_2024105766_홍서연/
 ├─ TP계획서_2024105766_홍서연.pdf
 ├─ README.md
+├─ requirements.txt       # 필요한 라이브러리 목록 (numpy, matplotlib)
 ├─ src/jump_ai.ipynb        # 전체 코드 (Colab 실행 결과 포함)
 ├─ data/                    # 노트북이 생성한 학습·테스트 데이터 (CSV)
 ├─ results/                 # 그래프 6개 + 플레이 데모 GIF (dt_experiment, learning_curve, decision_boundary, agent_scores, margin_experiment, data_size, demo_mlp.gif)
@@ -31,7 +32,7 @@ TP_2024105766_홍서연/
 
 - 실행 환경: Google Colab (GPU 불필요)
 - Python 3.13.18, numpy 2.4.6, matplotlib 3.10.0 (Colab 실행 환경)
-- 외부 라이브러리: numpy, matplotlib만 사용 (머신러닝 라이브러리 미사용)
+- 외부 라이브러리: numpy, matplotlib만 사용 (머신러닝 라이브러리 미사용) — `requirements.txt`에 명시
 
 ## 4. 실행 방법
 
@@ -42,7 +43,7 @@ TP_2024105766_홍서연/
 
 **로컬 (선택)**
 ```bash
-pip install numpy matplotlib jupyter
+pip install -r requirements.txt jupyter
 cd src
 jupyter nbconvert --to notebook --execute --inplace jump_ai.ipynb
 ```
@@ -86,6 +87,7 @@ jupyter nbconvert --to notebook --execute --inplace jump_ai.ipynb
 - 중점 방식이 정확한 이유(속도 그래프 아래 사다리꼴 넓이 = 구간 가운데 속도 × dt)를 유도해 노트북 설명 셀에 수식으로 추가
 - 결과 해석 셀 4개(학습 곡선, 결정 경계, 게임 대결, 데이터 양)를 그래프와 출력을 보고 직접 작성. Claude가 수치 오류 수정과 일부 설명(MLP 학습 곡선의 튀는 값 원인, 과적합 여부)을 보완
 - 발표 영상 구성(Colab 실행 → 설명 → 실행 결과 확인 → 결과 분석)과 시드 고정 이유 설명을 직접 기획
+- 발표 대본을 직접 수정하고, 발표자료·대본의 수정 방향(슬라이드 제목, 그래프 설명 순서, 고정 거리 규칙 k별 결과 추가, 결론 통일, 학습 곡선 슬라이드 제외)을 직접 결정. 낭독 시간을 직접 측정해 분량을 조정함. Claude가 이 수정 사항을 발표자료와 대본에 반영
 - GitHub 저장소 생성 및 단계별 커밋
 
 ## 7. 참고 출처
